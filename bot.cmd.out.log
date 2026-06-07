@@ -1,0 +1,358 @@
+2026-05-31 15:16:37  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:16:37  [36m[INFO]     [0m   MANHUNT BOT v3  —  UNSTOPPABLE HUNTER
+2026-05-31 15:16:37  [36m[INFO]     [0m    Target  : mr_xyous
+2026-05-31 15:16:37  [36m[INFO]     [0m    Server  : mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:16:37  [36m[INFO]     [0m    Watchdog: every 150ms — cannot stop
+2026-05-31 15:16:37  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:16:37  [36m[INFO]     [0m  Connecting → mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:18:48  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:18:48  [36m[INFO]     [0m   MANHUNT BOT v3  —  UNSTOPPABLE HUNTER
+2026-05-31 15:18:48  [36m[INFO]     [0m    Target  : mr_xyous
+2026-05-31 15:18:48  [36m[INFO]     [0m    Server  : mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:18:48  [36m[INFO]     [0m    Watchdog: every 150ms — cannot stop
+2026-05-31 15:18:48  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:18:48  [36m[INFO]     [0m  Connecting → mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:18:49  [33m[TARGET]   [0m  mr_xyous joined — acquiring…
+2026-05-31 15:18:49  [32m[SPAWN]    [0m  Spawned at (4,111,3) | HP:undefined Food:undefined
+2026-05-31 15:18:49  [31m[COMBAT]   [0m  IDLE → SEARCHING
+2026-05-31 15:18:49  [33m[TARGET]   [0m  🎯 Target on spawn: mr_xyous at (13,115,-8)
+2026-05-31 15:18:49  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:49  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:49  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:49  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:49  [31m[COMBAT]   [0m  SEARCHING → ENGAGING
+2026-05-31 15:18:49  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:49  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:49  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:49  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:49  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:49  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:49  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:49  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:49  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:49  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:50  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:50  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:50  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:50  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:50  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:50  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:51  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:51  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:51  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:51  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:51  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:51  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:52  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:52  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:52  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:52  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:52  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:52  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:53  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:53  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:53  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:53  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:53  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:53  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:54  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:54  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:54  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:54  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:54  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:54  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:18:55  [PATH]  Target 4 blocks above — pillaring
+2026-05-31 15:18:55  [PATH]  Mining 23 scaffold blocks before climbing
+2026-05-31 15:18:55  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:18:55  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:18:55  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:18:55  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:38  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:33:38  [36m[INFO]     [0m   MANHUNT BOT v3  —  UNSTOPPABLE HUNTER
+2026-05-31 15:33:38  [36m[INFO]     [0m    Target  : mr_xyous
+2026-05-31 15:33:38  [36m[INFO]     [0m    Server  : mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:33:38  [36m[INFO]     [0m    Watchdog: every 150ms — cannot stop
+2026-05-31 15:33:38  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:33:38  [36m[INFO]     [0m  Connecting → mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:33:39  [33m[TARGET]   [0m  mr_xyous joined — acquiring…
+2026-05-31 15:33:40  [32m[SPAWN]    [0m  Spawned at (2,110,8) | HP:undefined Food:undefined
+2026-05-31 15:33:40  [31m[COMBAT]   [0m  IDLE → SEARCHING
+2026-05-31 15:33:40  [33m[TARGET]   [0m  🎯 Target on spawn: mr_xyous at (13,115,-8)
+2026-05-31 15:33:40  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:40  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:40  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:40  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:40  [31m[COMBAT]   [0m  SEARCHING → ENGAGING
+2026-05-31 15:33:40  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:40  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:40  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:40  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:40  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:40  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:40  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:40  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:40  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:40  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:40  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:40  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:40  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:40  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:41  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:41  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:41  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:41  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:41  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:41  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:42  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:42  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:42  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:42  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:42  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:42  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:42  [PATH]  Target 5 blocks above — pillaring
+2026-05-31 15:33:42  [PATH]  Mining 29 scaffold blocks before climbing
+2026-05-31 15:33:42  [PATH]  Scaffold scan: 0 dirt/cobblestone candidates
+2026-05-31 15:33:42  [PATH]  Could not mine nearby dirt/cobblestone safely
+2026-05-31 15:33:42  [PATH]  No safe dirt/cobblestone to mine - abandoning climb
+2026-05-31 15:33:42  [33m[WARNING]  [0m  No path — watchdog will retry
+2026-05-31 15:33:42  [33m[RECONNECT][0m  "kicked: multiplayer.disconnect.duplicate_login" — retry #1 in 10s
+2026-05-31 15:33:42  [33m[RECONNECT][0m  "socketClosed" — retry #2 in 20s
+2026-05-31 15:33:51  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:33:51  [36m[INFO]     [0m   MANHUNT BOT v3  —  UNSTOPPABLE HUNTER
+2026-05-31 15:33:51  [36m[INFO]     [0m    Target  : mr_xyous
+2026-05-31 15:33:51  [36m[INFO]     [0m    Server  : mrxyous-eyWa.aternos.me:49020
+2026-05-31 15:33:51  [36m[INFO]     [0m    Watchdog: every 150ms — cannot stop
+2026-05-31 15:33:51  [36m[INFO]     [0m  ══════════════════════════════════════════════════════
+2026-05-31 15:33:51  [36m[INFO]     [0m  Connecting → mrxyous-eyWa.aternos.me:49020
